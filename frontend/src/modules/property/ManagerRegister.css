@@ -1,0 +1,120 @@
+.manager-register-container {
+    min-height: 100vh;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.manager-register-card {
+    width: 100%;
+    max-width: 750px;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.manager-register-card h1 {
+    text-align: center;
+    color: #172554;
+    letter-spacing: 3px;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.manager-register-card h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.manager-register-card > p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.manager-register-card h3 {
+    color: #1d4ed8;
+    font-size: 17px;
+    margin: 25px 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.manager-register-card input,
+.manager-register-card textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    font-family: inherit;
+}
+
+.manager-register-card input:focus,
+.manager-register-card textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.manager-register-card textarea {
+    resize: vertical;
+}
+
+.manager-register-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #1d4ed8;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.manager-register-card button:hover {
+    background: #1e40af;
+}
+
+.manager-register-card button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.manager-register-card button[type="button"] {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.manager-register-card button[type="button"]:hover {
+    background: #cbd5e1;
+}
+
+.manager-register-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .manager-register-card {
+        padding: 25px 18px;
+    }
+
+    .manager-register-card h2 {
+        font-size: 21px;
+    }
+}

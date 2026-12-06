@@ -1,0 +1,233 @@
+/* Main Dashboard */
+
+.resident-dashboard {
+    min-height: 100vh;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Header */
+
+.resident-header {
+    background: #172554;
+    color: white;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.resident-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.resident-header div {
+    font-size: 15px;
+}
+
+/* Main Content */
+
+.resident-content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.resident-content h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #172554;
+}
+
+.resident-subtitle {
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+/* Property Cards */
+
+.resident-property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.resident-property-card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resident-property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.resident-property-card h2 {
+    color: #1d4ed8;
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.resident-property-card h3 {
+    color: #172554;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.resident-property-card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.resident-property-card strong {
+    color: #334155;
+}
+
+.resident-property-card hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+/* Application Status */
+
+.resident-status {
+    display: inline-block;
+    background: #dcfce7;
+    color: #15803d;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Error Message */
+
+.resident-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .resident-header {
+        padding: 18px 20px;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .resident-content {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .resident-content h1 {
+        font-size: 25px;
+    }
+
+    .resident-property-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resident-property-card {
+        padding: 22px;
+    }
+}
+
+/* Submitted Tickets List */
+
+.ticket-list {
+    display: grid;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.ticket-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.ticket-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.ticket-id {
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.ticket-title {
+    margin: 0;
+    font-size: 17px;
+    color: #0f172a;
+}
+
+.ticket-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.ticket-description {
+    margin: 0;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.5;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-in-progress {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.status-completed {
+    background: #dcfce7;
+    color: #15803d;
+}
